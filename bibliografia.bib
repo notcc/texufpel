@@ -42,139 +42,172 @@
 % Tipo article -- artigo de periódico (revista científica). Título do periódico em
 % negrito; local, volume, número, páginas e data (Manual, p. 46-47). Sem local
 % conhecido, o estilo escreve [s. l.].
+% address e publisher trazem o local e o nome da editora do periódico na época
+% do fascículo citado, não os de quem hospeda o DOI hoje.
 %------------------------------------------------------------------------------
 
 % Fonte: DOI 10.1112/plms/s2-42.1.230. Escrito e apresentado em 1936, mas o
 % registro do periódico data a publicação de 1937 (s2-42, 1936-1937).
+% Editora: a série 2 saía em Londres por Hodgson & Son (imprenta dos v. 39,
+% 1935, e v. 45, 1939; zbMATH: "London Mathematical Society, London; Hodgson,
+% London").
 @article{Turing:1937:OCN,
-  author  = {Turing, Alan Mathison},
-  title   = {On computable numbers, with an application to the {Entscheidungsproblem}},
-  journal = {Proceedings of the London Mathematical Society},
-  volume  = {s2-42},
-  number  = {1},
-  pages   = {230--265},
-  year    = {1937},
-  doi     = {10.1112/plms/s2-42.1.230}
+  author    = {Turing, Alan Mathison},
+  title     = {On computable numbers, with an application to the {Entscheidungsproblem}},
+  journal   = {Proceedings of the London Mathematical Society},
+  address   = {London},
+  publisher = {Hodgson \& Son},
+  volume    = {s2-42},
+  number    = {1},
+  pages     = {230--265},
+  year      = {1937},
+  doi       = {10.1112/plms/s2-42.1.230}
 }
 
-% Fonte: Oxford Academic, Mind, v. LIX, n. 236, out. 1950.
+% Fonte: Oxford Academic, Mind, v. LIX, n. 236, out. 1950. Editora: o
+% fascículo diz "Published for the Mind Association by Thomas Nelson & Sons",
+% Edinburgh.
 @article{Turing:1950:CMI,
-  author  = {Turing, Alan Mathison},
-  title   = {Computing machinery and intelligence},
-  journal = {Mind},
-  volume  = {59},
-  number  = {236},
-  pages   = {433--460},
-  month   = oct,
-  year    = {1950},
-  doi     = {10.1093/mind/LIX.236.433}
+  author    = {Turing, Alan Mathison},
+  title     = {Computing machinery and intelligence},
+  journal   = {Mind},
+  address   = {Edinburgh},
+  publisher = {Thomas Nelson \& Sons},
+  volume    = {59},
+  number    = {236},
+  pages     = {433--460},
+  month     = oct,
+  year      = {1950},
+  doi       = {10.1093/mind/LIX.236.433}
 }
 
 % Fonte: Bell System Technical Journal, parte 1 (julho de 1948). A parte 2
-% saiu no v. 27, n. 4, p. 623-656, em outubro de 1948.
+% saiu no v. 27, n. 4, p. 623-656, em outubro de 1948. Editora: capa do
+% v. 27 ("American Telephone and Telegraph Company, New York").
 @article{Shannon:1948:MTC,
-  author  = {Shannon, Claude Elwood},
-  title   = {A mathematical theory of communication},
-  journal = {Bell System Technical Journal},
-  volume  = {27},
-  number  = {3},
-  pages   = {379--423},
-  month   = jul,
-  year    = {1948},
-  doi     = {10.1002/j.1538-7305.1948.tb01338.x}
+  author    = {Shannon, Claude Elwood},
+  title     = {A mathematical theory of communication},
+  journal   = {Bell System Technical Journal},
+  address   = {New York},
+  publisher = {American Telephone and Telegraph Company},
+  volume    = {27},
+  number    = {3},
+  pages     = {379--423},
+  month     = jul,
+  year      = {1948},
+  doi       = {10.1002/j.1538-7305.1948.tb01338.x}
 }
 
-% Fonte: Springer, Numerische Mathematik, v. 1, dez. 1959.
+% Fonte: Springer, Numerische Mathematik, v. 1, dez. 1959. Editora:
+% Springer-Verlag, Berlin (Wikisource: "Springer, Berlin, Heidelberg").
 @article{Dijkstra:1959:NTP,
-  author  = {Dijkstra, Edsger Wybe},
-  title   = {A note on two problems in connexion with graphs},
-  journal = {Numerische Mathematik},
-  volume  = {1},
-  pages   = {269--271},
-  month   = dec,
-  year    = {1959},
-  doi     = {10.1007/BF01386390}
+  author    = {Dijkstra, Edsger Wybe},
+  title     = {A note on two problems in connexion with graphs},
+  journal   = {Numerische Mathematik},
+  address   = {Berlin},
+  publisher = {Springer},
+  volume    = {1},
+  pages     = {269--271},
+  month     = dec,
+  year      = {1959},
+  doi       = {10.1007/BF01386390}
 }
 
 % Carta ao editor (seção de um periódico, Manual, p. 46). O título publicado
 % inclui o nome da seção. Fonte: DOI 10.1145/362929.362947.
 @article{Dijkstra:1968:GTS,
-  author  = {Dijkstra, Edsger Wybe},
-  title   = {Letters to the editor: go to statement considered harmful},
-  journal = {Communications of the ACM},
-  volume  = {11},
-  number  = {3},
-  pages   = {147--148},
-  year    = {1968},
-  doi     = {10.1145/362929.362947}
+  author    = {Dijkstra, Edsger Wybe},
+  title     = {Letters to the editor: go to statement considered harmful},
+  journal   = {Communications of the ACM},
+  address   = {New York},
+  publisher = {ACM},
+  volume    = {11},
+  number    = {3},
+  pages     = {147--148},
+  year      = {1968},
+  doi       = {10.1145/362929.362947}
 }
 
 % Artigo em páginas não contínuas. Fonte: Communications of the ACM, v. 12,
 % n. 10, out. 1969; DOI 10.1145/363235.363259.
 @article{Hoare:1969:ABC,
-  author  = {Hoare, Charles Antony Richard},
-  title   = {An axiomatic basis for computer programming},
-  journal = {Communications of the ACM},
-  volume  = {12},
-  number  = {10},
-  pages   = {576--580, 583},
-  month   = oct,
-  year    = {1969},
-  doi     = {10.1145/363235.363259}
+  author    = {Hoare, Charles Antony Richard},
+  title     = {An axiomatic basis for computer programming},
+  journal   = {Communications of the ACM},
+  address   = {New York},
+  publisher = {ACM},
+  volume    = {12},
+  number    = {10},
+  pages     = {576--580, 583},
+  month     = oct,
+  year      = {1969},
+  doi       = {10.1145/363235.363259}
 }
 
 % Fonte: Communications of the ACM, v. 13, n. 6, jun. 1970.
 @article{Codd:1970:RMD,
-  author  = {Codd, Edgar Frank},
-  title   = {A relational model of data for large shared data banks},
-  journal = {Communications of the ACM},
-  volume  = {13},
-  number  = {6},
-  pages   = {377--387},
-  month   = jun,
-  year    = {1970},
-  doi     = {10.1145/362384.362685}
+  author    = {Codd, Edgar Frank},
+  title     = {A relational model of data for large shared data banks},
+  journal   = {Communications of the ACM},
+  address   = {New York},
+  publisher = {ACM},
+  volume    = {13},
+  number    = {6},
+  pages     = {377--387},
+  month     = jun,
+  year      = {1970},
+  doi       = {10.1145/362384.362685}
 }
 
 % Fonte: Microsoft Research (página do autor) e DOI 10.1145/359545.359563.
 @article{Lamport:1978:TCO,
-  author  = {Lamport, Leslie},
-  title   = {Time, clocks, and the ordering of events in a distributed system},
-  journal = {Communications of the ACM},
-  volume  = {21},
-  number  = {7},
-  pages   = {558--565},
-  month   = jul,
-  year    = {1978},
-  doi     = {10.1145/359545.359563}
+  author    = {Lamport, Leslie},
+  title     = {Time, clocks, and the ordering of events in a distributed system},
+  journal   = {Communications of the ACM},
+  address   = {New York},
+  publisher = {ACM},
+  volume    = {21},
+  number    = {7},
+  pages     = {558--565},
+  month     = jul,
+  year      = {1978},
+  doi       = {10.1145/359545.359563}
 }
 
 % Fonte: RePEc/IDEAS (registro do periódico), Management Science, v. 6,
-% n. 1, out. 1959. O registro traz só as iniciais dos prenomes.
+% n. 1, out. 1959. O registro traz só as iniciais dos prenomes. Editora: The
+% Institute of Management Sciences (TIMS), antecessora do INFORMS; o registro
+% do periódico na ZDB/EconBiz dá Baltimore como local inicial de publicação.
 @article{Dantzig:1959:TDP,
-  author  = {Dantzig, G. B. and Ramser, J. H.},
-  title   = {The truck dispatching problem},
-  journal = {Management Science},
-  volume  = {6},
-  number  = {1},
-  pages   = {80--91},
-  month   = oct,
-  year    = {1959},
-  doi     = {10.1287/mnsc.6.1.80}
+  author    = {Dantzig, G. B. and Ramser, J. H.},
+  title     = {The truck dispatching problem},
+  journal   = {Management Science},
+  address   = {Baltimore},
+  publisher = {The Institute of Management Sciences},
+  volume    = {6},
+  number    = {1},
+  pages     = {80--91},
+  month     = oct,
+  year      = {1959},
+  doi       = {10.1287/mnsc.6.1.80}
 }
 
 % Fonte: RePEc/IDEAS (registro do periódico), Operations Research, v. 35,
-% n. 2, abr. 1987.
+% n. 2, abr. 1987. Editora: Operations Research Society of America (ORSA),
+% antecessora do INFORMS, com sede em Baltimore (Mount Royal and Guilford
+% Avenues) em 1987.
 @article{Solomon:1987:AVR,
-  author  = {Solomon, Marius M.},
-  title   = {Algorithms for the vehicle routing and scheduling problems with time window constraints},
-  journal = {Operations Research},
-  volume  = {35},
-  number  = {2},
-  pages   = {254--265},
-  month   = apr,
-  year    = {1987},
-  doi     = {10.1287/opre.35.2.254}
+  author    = {Solomon, Marius M.},
+  title     = {Algorithms for the vehicle routing and scheduling problems with time window constraints},
+  journal   = {Operations Research},
+  address   = {Baltimore},
+  publisher = {Operations Research Society of America},
+  volume    = {35},
+  number    = {2},
+  pages     = {254--265},
+  month     = apr,
+  year      = {1987},
+  doi       = {10.1287/opre.35.2.254}
 }
 
 
@@ -254,10 +287,14 @@
 % RFC: relatório técnico da série Request for Comments. O número vai junto
 % com o nome da série, em type.
 % Fonte: RFC Editor (info/rfc791): J. Postel, set. 1981, DOI 10.17487/RFC791.
+% Local: a folha de rosto da RFC 791 traz o Information Sciences Institute
+% (University of Southern California), Marina del Rey, onde ficava o RFC
+% Editor em 1981.
 @techreport{Postel:1981:IP,
   author      = {Postel, Jon},
   title       = {Internet protocol},
   institution = {RFC Editor},
+  address     = {Marina del Rey},
   type        = {Request for Comments 791},
   year        = {1981},
   doi         = {10.17487/RFC791},
@@ -464,10 +501,11 @@
 % Oito organizadores: a lista mostra o primeiro seguido de et al.
 % Fonte: seção "Como citar" do próprio documento (SBC, 2017, 153 p.,
 % ISBN 978-85-7669-424-3).
-% VERIFICAR: local de publicação (o documento não informa).
+% Local: sede da SBC, em Porto Alegre desde 1998.
 @booklet{Zorzo:2017:RFC,
   author    = {Zorzo, Avelino Francisco and Nunes, Daltro and Matos, Ecivaldo and Steinmacher, Igor and Leite, Jair and Araujo, Renata Mendes and Correia, Ronaldo and Martins, Simone},
   title     = {Referenciais de formação para os cursos de graduação em computação},
+  address   = {Porto Alegre},
   publisher = {Sociedade Brasileira de Computação},
   year      = {2017},
   pages     = {153}
@@ -545,9 +583,11 @@
 
 % Conjunto de dados. Fonte: UCI Machine Learning Repository (citação
 % sugerida: Fisher, R. (1936). Iris [Dataset]; DOI 10.24432/C56C76).
+% Local: o repositório é mantido pela University of California, Irvine.
 @misc{Fisher:1936:IRI,
   author       = {Fisher, R. A.},
   title        = {Iris},
+  address      = {Irvine},
   publisher    = {UCI Machine Learning Repository},
   year         = {1936},
   howpublished = {Conjunto de dados},
