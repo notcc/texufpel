@@ -72,6 +72,28 @@ Documentos explicativos com orientações sobre funcionalidades específicas e f
 
 ---
 
+### Se você recebeu somente o PDF já exportado
+
+Se o arquivo `.tex` estiver disponível, use `\fichacatalografica[ficha.pdf]` e
+compile de novo. Se você só tiver o PDF, guarde uma cópia e confira se há uma
+página provisória para a ficha. Se houver, substitua essa página pela ficha da
+biblioteca, mantendo o total de páginas. Se a ficha estiver ausente e não houver
+página provisória, insira-a imediatamente depois da folha de rosto.
+
+Em um exemplo de quatro páginas em que capa e folha de rosto são as duas
+primeiras, abra o PDF em um editor que permita inserir páginas na posição
+escolhida. No [PDF Fan, em Inserir páginas no PDF](https://pdf.fan/pt-br/inserir-paginas-pdf/),
+use **Adicionar páginas de outro PDF**, selecione a página da ficha e escolha
+**Página 2** em **Inserir depois de**. O resultado terá cinco páginas, com a
+ficha na terceira. Use a posição da miniatura, pois ela pode ser diferente do
+número impresso na página.
+
+Antes da entrega, confira as duas páginas vizinhas à ficha, a numeração visível,
+os links do sumário e as exigências de formato do seu curso. Faça a alteração
+antes de aplicar qualquer assinatura digital ao arquivo.
+
+---
+
 ## 🖼️ Arquivos de apoio
 
 - **`ufpel.pdf`** e **`ufpelw.pdf`**\
