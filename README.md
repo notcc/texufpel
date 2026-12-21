@@ -51,6 +51,12 @@ Os arquivos abaixo são **modelos completos e funcionais**, prontos para adapta�
 
 ---
 
+### 🪧🧑‍🔬 Poster / Banner
+
+- Exemplo 1 - <https://www.overleaf.com/project/6b29762a5f850f8dff34e12f/share#2885a105d82a6666167f50b553e143f232f32f69af1abacc>
+
+---
+
 ## 🛠️ Arquivos auxiliares e tutoriais
 
 Documentos explicativos com orientações sobre funcionalidades específicas e formatações recorrentes em trabalhos acadêmicos.
