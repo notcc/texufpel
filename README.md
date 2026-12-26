@@ -6,6 +6,28 @@ O objetivo é facilitar a escrita, padronização e formatação de documentos a
 
 ---
 
+## Gerador de declaração de uso de IA
+
+_Produz a declaração exigida pela Portaria CNPq nº 3.004/2026, art. 4º, e pela Portaria CAPES nº 494/2026, arts. 14 e 32._
+
+<https://ia-para-pesquisa-academica.github.io/Gerador-de-declaracao-de-uso-de-IA/>
+
+---
+
+## 📊 Slides
+
+- Exemplo 1 - <https://www.overleaf.com/read/ypzskcxbpvfb#c1803f>
+- Exemplo 2 - <https://www.overleaf.com/project/6ad8045ac639ee8038aea4f9/share#c6af507a7347d140d8e5bf79fdb294b76b9986178b517595>
+- Exemplo 3 - <https://www.overleaf.com/project/6ad80a86d19928eb64043a3b/share#804600748c78fa01817e2b599735ef61cd7f4191f62ab25b>
+
+---
+
+## 🪧🧑‍🔬 Poster / Banner
+
+- Exemplo 1 - <https://www.overleaf.com/project/6b29762a5f850f8dff34e12f/share#2885a105d82a6666167f50b553e143f232f32f69af1abacc>
+
+---
+
 ## 📁 Estrutura do Repositório
 
 ### 📌 Arquivos principais
@@ -40,20 +62,6 @@ Os arquivos abaixo são **modelos completos e funcionais**, prontos para adapta�
 - **`qualificação/exemplo-qualificacao.tex`** – Exame de Qualificação
 
 - **`trabalho-individual/exemplo-ti.tex`** – Trabalho Individual de mestrado (opção `ti`) ou doutorado (opção `tid`)
-
----
-
-## 📊 Slides
-
-- Exemplo 1 - <https://www.overleaf.com/read/ypzskcxbpvfb#c1803f>
-- Exemplo 2 - <https://www.overleaf.com/project/6ad8045ac639ee8038aea4f9/share#c6af507a7347d140d8e5bf79fdb294b76b9986178b517595>
-- Exemplo 3 - <https://www.overleaf.com/project/6ad80a86d19928eb64043a3b/share#804600748c78fa01817e2b599735ef61cd7f4191f62ab25b>
-
----
-
-### 🪧🧑‍🔬 Poster / Banner
-
-- Exemplo 1 - <https://www.overleaf.com/project/6b29762a5f850f8dff34e12f/share#2885a105d82a6666167f50b553e143f232f32f69af1abacc>
 
 ---
 
